@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicAppointmentSystem.API", "ClinicAppointmentSystem.API\ClinicAppointmentSystem.API.csproj", "{9E6B3516-6F85-4251-8942-88618C4B6B22}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicAppointmentSystem.Application", "ClinicAppointmentSystem.Application\ClinicAppointmentSystem.Application.csproj", "{E4EBF563-A2EE-4299-86CE-D38B0079906B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicAppointmentSystem.Domain", "ClinicAppointmentSystem.Domain\ClinicAppointmentSystem.Domain.csproj", "{216EE350-CFC5-4224-B9A6-B6A6736E5DB0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicAppointmentSystem.Infrastructure", "ClinicAppointmentSystem.Infrastructure\ClinicAppointmentSystem.Infrastructure.csproj", "{5CE74055-2A67-4CB0-831A-5DB0027761C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClinicAppointmentSystem.Tests", "ClinicAppointmentSystem.Tests\ClinicAppointmentSystem.Tests.csproj", "{58E10E26-F797-46CE-AC08-11771C82FD8A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E6B3516-6F85-4251-8942-88618C4B6B22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E6B3516-6F85-4251-8942-88618C4B6B22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E6B3516-6F85-4251-8942-88618C4B6B22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E6B3516-6F85-4251-8942-88618C4B6B22}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4EBF563-A2EE-4299-86CE-D38B0079906B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4EBF563-A2EE-4299-86CE-D38B0079906B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4EBF563-A2EE-4299-86CE-D38B0079906B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4EBF563-A2EE-4299-86CE-D38B0079906B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{216EE350-CFC5-4224-B9A6-B6A6736E5DB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{216EE350-CFC5-4224-B9A6-B6A6736E5DB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{216EE350-CFC5-4224-B9A6-B6A6736E5DB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{216EE350-CFC5-4224-B9A6-B6A6736E5DB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CE74055-2A67-4CB0-831A-5DB0027761C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CE74055-2A67-4CB0-831A-5DB0027761C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CE74055-2A67-4CB0-831A-5DB0027761C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CE74055-2A67-4CB0-831A-5DB0027761C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58E10E26-F797-46CE-AC08-11771C82FD8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58E10E26-F797-46CE-AC08-11771C82FD8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58E10E26-F797-46CE-AC08-11771C82FD8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58E10E26-F797-46CE-AC08-11771C82FD8A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E76771FB-DF72-468D-86D9-303691C4929A}
+	EndGlobalSection
+EndGlobal

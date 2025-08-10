@@ -1,0 +1,6 @@
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.csproj.AssemblyReference.cache
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.AssemblyInfoInputs.cache
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.AssemblyInfo.cs
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Application\obj\Debug\net8.0\ClinicAppointmentSystem.Application.sourcelink.json

@@ -1,0 +1,12 @@
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\bin\Debug\net8.0\ClinicAppointmentSystem.Domain.deps.json
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\bin\Debug\net8.0\ClinicAppointmentSystem.Domain.dll
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\bin\Debug\net8.0\ClinicAppointmentSystem.Domain.pdb
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.AssemblyInfo.cs
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.sourcelink.json
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.dll
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\refint\ClinicAppointmentSystem.Domain.dll
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ClinicAppointmentSystem.Domain.pdb
+C:\Users\hp\Clinic-Appointmant-System\clinic-appointment-system_ttp2epmz2540_team-8\ClinicAppointmentSystem\ClinicAppointmentSystem.Domain\obj\Debug\net8.0\ref\ClinicAppointmentSystem.Domain.dll

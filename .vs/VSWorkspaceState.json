@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ClinicAppointmentSystem.API",
+    "\\ClinicAppointmentSystem.Application",
+    "\\ClinicAppointmentSystem.Application\\DTOs",
+    "\\ClinicAppointmentSystem.Application\\Interfaces",
+    "\\ClinicAppointmentSystem.Infrastructure\\Data"
+  ],
+  "PreviewInSolutionExplorer": false
+}
